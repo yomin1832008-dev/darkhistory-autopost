@@ -1,0 +1,37 @@
+{
+  "updated": null,
+  "page": "evilpers",
+  "platforms": [
+    "instagram"
+  ],
+  "cycle": null,
+  "phase": "0/12 not started",
+  "country": null,
+  "subject": {
+    "winner": null,
+    "fallback": null
+  },
+  "facts": {
+    "claims": 0,
+    "double_sourced": 0,
+    "cut": 0
+  },
+  "revision": 0,
+  "slot": "06:45 +05:00",
+  "posted": 0,
+  "medians": {
+    "views": null,
+    "hold_3s": null,
+    "watch_pct": null,
+    "follows_per_1k": null,
+    "n": 0
+  },
+  "experiment": {
+    "id": null,
+    "variable": null,
+    "arms": {}
+  },
+  "reserve": 0,
+  "reserve_items": [],
+  "issues": []
+}

@@ -1,0 +1,37 @@
+{
+  "approved": true,
+  "post_after": "2026-12-09T06:45:00+05:00",
+  "platforms": ["instagram"],
+  "youtube": {
+    "title": "The Cruelest Person in Romania's History?",
+    "description": "Two lines on who, what and how it ended.\n\nSources:\n1. ...\n2. ...\n\n#shorts #history #darkhistory",
+    "tags": ["history", "dark history", "romania", "shorts"],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Hook line.\n\nShort body.\n\nWhich country should we cover next?\n\n#history #darkhistory #romania"
+  },
+  "meta": {
+    "cycle": "DH-2026-12-08",
+    "country": "Romania",
+    "region": "Eastern Europe",
+    "subject": "Full name",
+    "years": "1918-1989",
+    "era": "modern",
+    "type": "ruler",
+    "status": "deceased (1989)",
+    "sensitive": false,
+    "sensitive_reason": "",
+    "hook": "First spoken line",
+    "length_s": 58,
+    "experiment": "EXP-01/QUESTION",
+    "arena_score": "44/50",
+    "review_score": "86/100",
+    "fact_sheet": "state/FACTS/romania.md",
+    "sources": ["https://...", "https://..."],
+    "first_comment": "Sources: 1) ... 2) ...",
+    "tiktok_caption": "...",
+    "why": "Why this country today"
+  }
+}
